@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+type: software
+title: "Sharp grid-size dependence in dimension-free polynomial sampling"
+message: "Please cite the accompanying preprint for the mathematical results."
+authors:
+  - family-names: Wang
+    given-names: Yuanhongde
+    alias: zianyan233
+    orcid: "https://orcid.org/0009-0002-0915-1481"
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "Sharp grid-size dependence in dimension-free polynomial sampling"
+  authors:
+    - family-names: Wang
+      given-names: Yuanhongde
+      orcid: "https://orcid.org/0009-0002-0915-1481"
+  year: 2026
+  notes: "Independent preprint, 15 December 2026."

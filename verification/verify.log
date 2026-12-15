@@ -1,0 +1,13 @@
+Cyclic Laurent identities and specialization passed for 933 moments
+Orders 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20 21 22 23 24 25 31 32 64 97 128 257
+Exact positivity margins and base comparisons passed for 6 instances
+Witness K=2 m=2 n=3 passed with 10 nonzero coefficients
+Witness K=3 m=3 n=5 passed with 111 nonzero coefficients
+Witness K=6 m=5 n=4 passed with 350 nonzero coefficients
+Witness K=7 m=7 n=3 passed with 330 nonzero coefficients
+Witness K=13 m=4 n=12 passed with 5915 nonzero coefficients
+Separated grid K=2 passed for 3 interpolation subsets
+Separated grid K=5 passed for 31 interpolation subsets
+Separated grid K=8 passed for 255 interpolation subsets
+Separated grid K=7 passed for 127 interpolation subsets
+PASS. All comparisons used exact integers or rational arithmetic.

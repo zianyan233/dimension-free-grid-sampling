@@ -1,0 +1,335 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1.03in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,mathtools}
+\usepackage[expansion=false]{microtype}
+\usepackage{xcolor}
+\definecolor{ink}{HTML}{1C4860}
+\usepackage[colorlinks,allcolors=ink,pdfauthor={Yuanhongde Wang},pdftitle={Sharp grid-size dependence in dimension-free polynomial sampling}]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newcommand{\D}{\mathbb D}
+\newcommand{\T}{\mathbb T}
+\newcommand{\C}{\mathbb C}
+\newcommand{\Om}{\Omega_K}
+\newcommand{\norm}[2]{\lVert #1\rVert_{#2}}
+\newcommand{\Rea}{\operatorname{Re}}
+\newcommand{\ee}{\mathrm e}
+\newcommand{\defeq}{\coloneqq}
+\setlength{\emergencystretch}{1.5em}
+\title{\color{ink}\bfseries Sharp grid-size dependence in dimension-free\\ polynomial sampling}
+\author{Yuanhongde Wang}
+\date{15 December 2026}
+\begin{document}
+\maketitle
+\begin{abstract}
+For polynomials on the polydisk with individual degrees below $K$, let
+$B_K$ be the least base for which sampling on the $K$th roots of unity
+costs at most $B_K^d$ in uniform norm, in every dimension and total degree $d$.
+We prove $B_K^K\asymp K/\log K$. In particular
+$K\log B_K=\log K-\log\log K+O(1)$. For products of arbitrary
+$K$-point sets of separation at least $\eta$ in the unit disk, the optimal
+worst-case base is of order $1/(\eta\sqrt K)$. These estimates answer
+Question~1 of Becker, Klein, Slote, Volberg and Zhang. The upper bounds
+come from positive weights on a circle whose scaled moments extend
+holomorphically. The cyclic lower bound couples the first and last
+nonconstant powers through averages in many variables.
+\end{abstract}
+
+\section{The question and the constants}
+Write $\D=\{z\in\C:|z|\le1\}$, $\T=\partial\D$ and
+$\Om=\{z\in\C:z^K=1\}$. Fix $K\ge2$.
+Consider analytic polynomials
+\[
+ f(x)=\sum_{|\alpha|\le d,\ 0\le\alpha_i<K} c_\alpha x^\alpha,
+ \qquad |\alpha|=\sum_i\alpha_i,
+\]
+and write $\norm fS=\sup_{x\in S}|f(x)|$. For $Y=\prod_{i=1}^n Z_i$,
+where $Z_i\subset\D$ and $|Z_i|=K$, the estimate in
+\cite[Theorem~1, (1.7)]{BKSVZ} takes the form
+\begin{equation}\label{ineq}
+ \norm f{\D^n}\le B^d\norm fY .
+\end{equation}
+The cited paper obtains $B=O((\log K)^2)$ when all $Z_i=\Om$.
+Its Question~1 on p.~475 asks for the optimal dependence on $K$,
+introducing the question with this cyclic example. We treat both the
+cyclic example and the separated sets of the full theorem.
+
+Let $C_K(d)$ be the supremum of the norm ratio in \eqref{ineq}
+over all $n\ge1$ and nonzero admissible $f$ for $Y=\Om^n$.
+The denominator is positive by univariate interpolation in each coordinate.
+The least base uniform in $d$ is
+$B_K=\sup_{d\ge1} C_K(d)^{1/d}$. It also equals
+$\lim_{d\to\infty} C_K(d)^{1/d}$. Indeed, products on disjoint variables
+give $C_K(a+b)\ge C_K(a)C_K(b)$, and the assertion follows by taking
+powers of any one example and using monotonicity in $d$.
+For $\eta>0$ let $B(K,\eta)$ denote the analogous least base uniform
+over all products with pairwise distances at least $\eta$ within each factor.
+We consider only feasible pairs $(K,\eta)$.
+
+\begin{theorem}\label{main}
+Let $r_K\in(0,1)$ be the unique solution of $16r_K^K=1-r_K$.
+For every $K\ge2$,
+\begin{equation}\label{bounds}
+ \max_{1\le m\le K}m^{1/(K+m-2)}\le B_K\le r_K^{-1}.
+\end{equation}
+Consequently, with absolute implied constants,
+\[
+ B_K^K\asymp \frac{K}{\log K},\qquad
+ B_K=1+\frac{\log K-\log\log K+O(1)}{K}.
+\]
+For separated products,
+\begin{equation}\label{gen}
+ \max\{1,(\eta\sqrt K)^{-1}\}
+ \le B(K,\eta)\le \frac{2560}{\eta\sqrt K}.
+\end{equation}
+\end{theorem}
+
+Thus the cyclic base tends to one. For comparison, the single-variable
+interpolation example tensorized in \cite[\S2]{BKSVZ} uses a block of
+degree $K-1$. Its gain per block is at most $O(\log K)$ by summing the
+absolute Lagrange weights on the circle. Our examples gain order
+$K/\log K$ in degree $K+O(K/\log K)$.
+All estimates of optimal dependence here are order estimates. We do not
+evaluate the exact finite-$K$ extremal base.
+
+\section{Transferring moments to an arbitrary number of variables}
+\begin{lemma}\label{transfer}
+Fix $0<r<1$ and $z\in\T^n$. Suppose for each coordinate $i$ there are
+polynomials $H_{i,k}$ for $0\le k<K$ satisfying
+\[
+ H_{i,k}(r)=r^k z_i^k .
+\]
+Suppose for every $s\in\T$ there are probabilities $p_{i,\xi}(s)$ on
+$\xi\in Z_i$, common to all $k$ in that coordinate, with
+\[
+ H_{i,k}(s)=s^k\sum_{\xi\in Z_i}p_{i,\xi}(s)\xi^k .
+\]
+Then $r^d|f(z)|\le\norm fY$.
+\end{lemma}
+\begin{proof}
+Consider the one-variable polynomial
+\[
+ F(s)=\sum_\alpha c_\alpha s^{d-|\alpha|}
+                    \prod_{i=1}^n H_{i,\alpha_i}(s).
+\]
+On the unit circle it equals $s^d$ times the expectation of $f$ under
+the product of the indicated probabilities. Hence $|F(s)|\le\norm fY$ there.
+The maximum modulus principle gives the same bound at $r$, where
+$F(r)=r^df(z)$.
+\end{proof}
+It suffices to do this for every $z\in\T^n$ by applying the same principle
+to the coordinates of $f$ successively. In particular we need only build
+one-coordinate weights. Negative powers of $s$ in a moment of order $k$
+may extend down to $-k$. Positive powers have no upper restriction.
+
+\section{The cyclic upper bound}
+Fix $z\in\T$, $0<r<1$, $b=r^K$, and assume $16b\le1-r$.
+For $s,\xi\in\T$ with $\xi\in\Om$ set
+\[
+ u=\frac{rz}{s\xi},\quad v=bs^K,\quad
+ T(u)=\sum_{k=1}^{K-1}u^k,\quad
+ p_\xi(s)=\frac{1}{K}\left(1+\frac{2\Rea((1-v)T(u))}{1-b^2}\right).
+\]
+To check the sign put $D=|1-u|$. The finite geometric progression gives
+\[
+ \left|\frac{u}{1-u}-(1-v)T(u)\right|
+ =\frac{|u^K+v(u-u^K)|}{D}\le\frac{3b}{D}.
+\]
+Since $1+2\Rea(u/(1-u))=(1-r^2)/D^2$, it follows that
+\[
+ K(1-b^2)D^2 p_\xi(s)\ge
+ 1-r^2-b^2D^2-6bD\ge 1-r^2-16b\ge0,
+\]
+using $D\le2$ and $b\le1$. These real weights sum to one since
+$\sum_{\xi\in\Om}\xi^j=0$ for $0<|j|<K$.
+
+For $1\le k<K$ the same orthogonality picks index $k$ from $T$
+and index $K-k$ from its conjugate. Thus
+\begin{equation}\label{scaled}
+ s^k\sum_{\xi\in\Om}p_\xi(s)\xi^k
+ =\frac{(1-bs^K)(rz)^k+(s^K-b)(r\bar z)^{K-k}}{1-b^2}.
+\end{equation}
+The right side is a polynomial in $s$. Its second term vanishes at $s=r$,
+leaving $(rz)^k$. For $k=0$ use $H_0=1$. Lemma~\ref{transfer}
+now gives the upper bound of \eqref{bounds}. Existence and uniqueness
+of $r_K$ follow from strict monotonicity of $16r^K+r$ on $[0,1]$.
+
+\section{A many-variable lower bound}
+Take $1\le m\le K$ and $\zeta=\exp(\pi\mathrm i/K)$. Work with the
+rotated variables $x_i=\bar\zeta\,y_i$, so $y_i\in\Om$ implies
+$x_i^K=-1$. Write
+\[
+ w=\frac1n\sum_{i=1}^n x_i,\qquad
+ w_i=\frac1n\left(1+\sum_{j\ne i}x_j\right),\qquad
+ G_m(t)=\sum_{j=0}^{m-1}t^j .
+\]
+Use the polynomial
+\[
+ P(x)=G_m(w)+\frac1n\sum_{i=1}^n x_i^{K-1} G_m(w_i).
+\]
+In the second summand $w_i$ is independent of $x_i$. Hence every
+individual degree is at most $K-1$, and the total degree is at most
+$K+m-2$. At $y_i=\zeta$ for all $i$ the value is $2m$.
+
+On the rotated grid $x_i^{K-1}=-\bar x_i$. Replacing $G_m(w_i)$ by
+$G_m(w)$ would therefore give $(1-\bar w)G_m(w)$, of modulus
+$|1-w^m|\le2$. Both averages lie in $\D$, and $|w_i-w|\le2/n$.
+Since $|v^j-w^j|\le j|v-w|$ for $v,w\in\D$,
+\[
+ |P(x)|\le 2+2m^2/n .
+\]
+Taking $n\to\infty$ with $K,m$ fixed proves
+$C_K(K+m-2)\ge m$. This proves the other half of \eqref{bounds}.
+
+To read off the asymptotics, let $L=\log K$ and $m=\lfloor K/L\rfloor$
+for large $K$. Then
+\[
+ K\log B_K\ge \frac{K\log m}{K+m-2}
+ =L-\log L-1+o(1).
+\]
+For the upper bound take $t=L-\log L+\log 64$ and $r=\exp(-t/K)$.
+For large $K$, $L/2\le t\le K$ and $1-r\ge t/(2K)\ge L/(4K)=16r^K$.
+This gives $K\log B_K\le t$. Exponentiation proves the two cyclic
+asymptotics in Theorem~\ref{main}, since $L^2/K\to0$.
+
+\section{Arbitrary separated products}
+Fix a $K$-point set $Z\subset\D$ with mutual distances at least $\eta$.
+Disks of radius $\eta/2$ around its points have disjoint interiors, so
+$\eta\sqrt K\le 2+\eta\le4$. Put $A=80/(\eta\sqrt K)\ge1$.
+
+\begin{lemma}\label{av}
+For every $z\in\T$ and $0\le m<K$ there are weights
+$\lambda_{m,\xi}\in\C$ on $Z$ such that
+\[
+ \sum_{\xi\in Z}\lambda_{m,\xi}\xi^k=z^k\quad(0\le k\le m),
+ \qquad |\lambda_{m,\xi}|\le A^m/K.
+\]
+\end{lemma}
+\begin{proof}
+Average the Lagrange formula for evaluation at $z$ over all
+$(m+1)$-element subsets, extending each vector by zeros off its subset.
+This proves the identities, and $\lambda_{0,\xi}=1/K$.
+For a fixed $\xi$, order its distances to the other points as
+$D_1\le\cdots\le D_{K-1}$. Packing the first $j+1$ disks into the disk
+about $\xi$ of radius $D_j+\eta/2$ gives
+\[
+ D_j\ge (\eta/2)(\sqrt{j+1}-1)\ge \eta\sqrt j/5 .
+\]
+Conditionally on the event that $\xi$ is selected, its absolute Lagrange
+weight is bounded by the product of $m$ entries sampled without replacement
+from $2/D_1,\ldots,2/D_{K-1}$. By the elementary symmetric mean
+inequality this product has expectation at most the $m$th power of
+the arithmetic mean. Indeed, at fixed sum, replacing any two entries
+by their average cannot decrease the elementary symmetric sum, as the
+only changing term is a nonnegative multiple of their product. Iterating
+on a largest and a smallest entry converges to the constant vector by
+the decrease in the sum of squares.
+The mean is at most $20/(\eta\sqrt{K-1})\le40/(\eta\sqrt K)$.
+Multiplying by the selection probability $(m+1)/K$ and using
+$m+1\le2^m$ finishes the proof.
+\end{proof}
+
+\subsection*{Correcting the reflected terms}
+Regard the weights as vectors indexed by $\xi$. Set $r=1/(32A)$,
+$\delta_m=\lambda_m-\lambda_{m-1}$ for $1\le m<K$, and
+\[
+ E=\sum_{m=1}^{K-1}r^{2m}\bar\delta_m,\qquad
+ a=\frac{r^2\bar E-E}{1-r^4},\qquad
+ \gamma_m=\delta_m+\mathbf1_{m=1}a .
+\]
+Then $E+a+r^2\bar a=0$. For $s\ne0$ define the vector
+\begin{equation}\label{sep}
+ p(s)=\lambda_0+\sum_{m=1}^{K-1}r^m
+           (s^{-m}\gamma_m+s^m\bar\gamma_m).
+\end{equation}
+It has mass one since $\delta_m$, $E$ and $a$ all have mass zero.
+At $s=r$, telescoping and the correction equation give $p(r)=\lambda_{K-1}$.
+
+For $|s|=1$ the entries are real. By Lemma~\ref{av},
+$\|\delta_m\|_\infty\le2A^m/K$, so
+\[
+ S=\sum_{m=1}^{K-1} r^m\|\delta_m\|_\infty\le\frac{2}{31K},\qquad
+ \|a\|_\infty\le\frac{\|E\|_\infty}{1-r^2}
+                 \le\frac{r S}{1-r^2}.
+\]
+Thus $\|p(s)-\lambda_0\|_\infty\le2(S+r\|a\|_\infty)
+\le2S/(1-r^2)<1/K$. This proves positivity.
+
+Finally $H_k(s)=s^k\sum_{\xi\in Z}p_\xi(s)\xi^k$ is a polynomial.
+Indeed, for $m>k$ the $k$th moment of $\delta_m$ vanishes by exactness
+of both interpolants. The correction at frequency one preserves this
+property because only $k=0$ needs checking there. This explains why
+the reflected terms in \eqref{sep} can be used even for a nonsymmetric
+set $Z$. Since $H_k(r)=r^kz^k$, Lemma~\ref{transfer} gives the upper
+bound $32A$ in \eqref{gen}.
+
+\subsection*{Necessity of the separation factor}
+Every admissible norm ratio is at least one. When
+$\eta\sqrt K\le1$, take $K$ points of a centered
+$\lceil\sqrt K\rceil$-by-$\lceil\sqrt K\rceil$ square grid of mesh $\eta$,
+including a neighboring pair. Its radius is at most
+$\eta(\lceil\sqrt K\rceil-1)/\sqrt2\le\eta\sqrt K$.
+Testing $f(x)=x^{K-1}$ and taking $(K-1)$st roots gives the lower bound.
+The worst-case base is unchanged if the minimum distance must equal
+$\eta$ exactly. One may append an unused coordinate sampled on a
+$K$-point set scaled down to attain that distance.
+This completes the proof of Theorem~\ref{main}.
+
+\section{The fixed-degree regime}
+The least uniform base and the cost at a fixed degree measure different
+features of the inequality. For completeness the latter admits the
+following elementary refinement.
+\begin{proposition}
+For $1\le d\le K/10$ one has
+$C_K(d)-1\asymp d^2/K^2$, with absolute constants.
+\end{proposition}
+\begin{proof}
+Normalize $\norm f{\D^n}=1$, and choose $z\in\T^n$ with $f(z)=1$
+after a phase change. Choose real $\theta_i$ with $|\theta_i|\le\pi/K$
+and $z_i\exp(\mathrm i\theta_i)\in\Om$. Put
+$g(t)=f((z_i\exp(\mathrm it\theta_i))_i)$.
+For $R\ge1$ one has $\norm f{R\D^n}\le R^d$ by applying the maximum
+principle to $s^df(x/s)$ for each $x\in\D^n$. Hence
+$|g(t)|\le\exp(\pi d|\Im t|/K)$. On the real line, Cauchy's estimate
+at radius $K/(\pi d)$ gives $|g''|\le2\ee(\pi d/K)^2$.
+Since $\Rea g$ is stationary at zero,
+$\Rea g(1)\ge1-\ee(\pi d/K)^2$, giving the upper bound.
+
+For the converse set $N=d+1$ and take $G_N(\bar\zeta y)/N$ with
+$\zeta=\exp(\pi\mathrm i/K)$. Its circle norm is one. At a sample
+write $\bar\zeta y=\exp(\mathrm it)$ with $\pi/K\le|t|\le\pi$.
+For $|t|\ge 2\pi/N$ its modulus is at most
+$1/(N\sin(|t|/2))\le1/2$.
+For smaller $|t|$ the modulus $\sin(N|t|/2)/(N\sin(|t|/2))$
+decreases with $|t|$, since $x\cot x$ decreases on $(0,\pi)$.
+At $t=\pi/K$ the deficit of its square from one is
+\[
+ N^{-2}\sum_{a,b=0}^{N-1}\!\big(1-\cos((a-b)\pi/K)\big)
+ \ge \frac{2}{N^2K^2}\sum_{a,b=0}^{N-1}(a-b)^2
+ =\frac{N^2-1}{3K^2}.
+\]
+This deficit bound holds also on the outer range, where the squared
+modulus is at most $1/4$. Since $(1-u)^{-1/2}\ge1+u/2$ for $0\le u<1$,
+the ratio is at least $1+d^2/(6K^2)$.
+\end{proof}
+
+\section*{Verification}
+The accompanying Lean~4 file \texttt{GridBounds.lean} proves
+Lemma~\ref{transfer} in a form allowing entire scaled moments, the cyclic
+upper bound on the torus, the two pointwise estimates for the lower
+construction and the algebraic correction identity in Section~5.
+It takes the generator of the cyclic grid with its defining properties
+as input. The degree bookkeeping for the witness, limiting arguments,
+packing and interpolation estimates, and Proposition~4 are proved
+in the text. The companion Python script checks finite instances by exact
+coefficient and rational arithmetic. The proofs do not depend on the tests.
+
+\begin{thebibliography}{9}
+\bibitem{BKSVZ}
+L. Becker, O. Klein, J. Slote, A. Volberg and H. Zhang.
+Dimension-free discretizations of the uniform norm by small product sets.
+\emph{Invent. Math.} \textbf{239} (2025), 469--503.
+\href{https://doi.org/10.1007/s00222-024-01306-9}{doi:10.1007/s00222-024-01306-9}.
+\end{thebibliography}
+\end{document}

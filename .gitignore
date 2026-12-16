@@ -1,4 +1,4 @@
-.codex-tasks/
+.*-tasks/
 **/.lake/
 **/__pycache__/
 *.py[cod]

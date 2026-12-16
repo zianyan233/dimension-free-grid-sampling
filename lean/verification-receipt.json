@@ -1,0 +1,187 @@
+{
+  "status": "accepted",
+  "lean": "4.33.1",
+  "mathlib_commit": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "mode": "cold serial; warnings as errors",
+  "proof_modules": 19,
+  "probe_files": 1,
+  "wall_seconds_total": 76.4959,
+  "peak_sampled_rss_kib": 1420144,
+  "runs": [
+    {
+      "module": "GridDyadicEdge",
+      "seconds": 4.6443,
+      "max_rss_kib": 1365652,
+      "returncode": 0
+    },
+    {
+      "module": "GridDyadicRect",
+      "seconds": 3.5618,
+      "max_rss_kib": 1364764,
+      "returncode": 0
+    },
+    {
+      "module": "GridDyadicSubbox",
+      "seconds": 4.799,
+      "max_rss_kib": 1377324,
+      "returncode": 0
+    },
+    {
+      "module": "GridDyadicGoursat",
+      "seconds": 3.9293,
+      "max_rss_kib": 1365436,
+      "returncode": 0
+    },
+    {
+      "module": "GridCexp",
+      "seconds": 4.1281,
+      "max_rss_kib": 1420144,
+      "returncode": 0
+    },
+    {
+      "module": "GridExpStrip",
+      "seconds": 4.676,
+      "max_rss_kib": 1385920,
+      "returncode": 0
+    },
+    {
+      "module": "GridStrip",
+      "seconds": 5.0804,
+      "max_rss_kib": 1380884,
+      "returncode": 0
+    },
+    {
+      "module": "GridRadial",
+      "seconds": 3.4194,
+      "max_rss_kib": 1356596,
+      "returncode": 0
+    },
+    {
+      "module": "GridDiscGeom",
+      "seconds": 2.7619,
+      "max_rss_kib": 1355248,
+      "returncode": 0
+    },
+    {
+      "module": "GridDiscDiff",
+      "seconds": 3.1426,
+      "max_rss_kib": 1408536,
+      "returncode": 0
+    },
+    {
+      "module": "GridDisc",
+      "seconds": 2.4397,
+      "max_rss_kib": 1359064,
+      "returncode": 0
+    },
+    {
+      "module": "GridPolyDiff",
+      "seconds": 2.8335,
+      "max_rss_kib": 1415160,
+      "returncode": 0
+    },
+    {
+      "module": "GridTransfer",
+      "seconds": 2.9625,
+      "max_rss_kib": 1373664,
+      "returncode": 0
+    },
+    {
+      "module": "GridPositive",
+      "seconds": 5.4414,
+      "max_rss_kib": 1374680,
+      "returncode": 0
+    },
+    {
+      "module": "GridRootFormula",
+      "seconds": 8.5636,
+      "max_rss_kib": 1394464,
+      "returncode": 0
+    },
+    {
+      "module": "GridCyclic",
+      "seconds": 3.0279,
+      "max_rss_kib": 1376320,
+      "returncode": 0
+    },
+    {
+      "module": "GridLower",
+      "seconds": 4.3814,
+      "max_rss_kib": 1368392,
+      "returncode": 0
+    },
+    {
+      "module": "GridCorrection",
+      "seconds": 2.5313,
+      "max_rss_kib": 1356824,
+      "returncode": 0
+    },
+    {
+      "module": "GridBounds",
+      "seconds": 2.0195,
+      "max_rss_kib": 1351612,
+      "returncode": 0
+    },
+    {
+      "module": "Probe",
+      "seconds": 2.1523,
+      "max_rss_kib": 1341352,
+      "returncode": 0
+    }
+  ],
+  "source_sha256": {
+    "lean/GridDyadicEdge.lean": "819e2e358b206330e551109e68933f687fb7561d53627273d307614ab8602ab6",
+    "lean/GridDyadicRect.lean": "7a02d6d73a9c31d0db2996f6b103a1625165a521360714521c2e4d8b7368be5f",
+    "lean/GridDyadicSubbox.lean": "76a44efde439e87298fda5d2a638fc5cd0a2a5ecb930bddc6713b7fa933fefdb",
+    "lean/GridDyadicGoursat.lean": "9f4a3ce7eb14c0b33feb01b4c32d4605c9a19450f91f378d37d0cb4663423ae0",
+    "lean/GridCexp.lean": "30b9207354c50cd2a1906b4db0d1ec1afb05c2b285809f77e7581eb83978efad",
+    "lean/GridExpStrip.lean": "a463176df4731c31b0d54c15f4959cd0516467eca716a8c4a8491ef80e49ffdf",
+    "lean/GridStrip.lean": "a13ce2d7c444db67ec446c912f2f4db3d09a9059ec8cd66c3f303713997ce00e",
+    "lean/GridRadial.lean": "97dd20167d6eda230ec21aee4c6234ded004fbf9de01d94902f15a1bd63bddde",
+    "lean/GridDiscGeom.lean": "f1ba90e667827504d68bedc3fb2c13dbd68758349114ba9e4b1b26544e025d9f",
+    "lean/GridDiscDiff.lean": "d2c0ed821667a6b233483adb391e5f7f3f4c866018a62c82bd168cd45686cb38",
+    "lean/GridDisc.lean": "83c417b07a1feb5591eb8327f6dec1cb98903be5eb62acb81914b74d07cc895e",
+    "lean/GridPolyDiff.lean": "1c608ee6e269c2eac9ffea7c96a7e594ee5b09c91e80442f9bf91f49fd1f0703",
+    "lean/GridTransfer.lean": "58619a4ca25576de6dc94234299dfde63670dc75aac4a0cf34391dbcc803695d",
+    "lean/GridPositive.lean": "32123633dba7beadb51af8f58e269c3c27db2864ffdfb94735d2a07bf2359290",
+    "lean/GridRootFormula.lean": "f79673692b27387d6b450fccc029de07b7c2edc8a8929f32c01a3c27651ca4fa",
+    "lean/GridCyclic.lean": "1933a70da18816919cd1d048f485d29f3b2627af267b35b21d179abe8ef3bb2c",
+    "lean/GridLower.lean": "573d41c8f891cbc50330e858d73ca6133b6c60ec049a1d33a8770c299d43089f",
+    "lean/GridCorrection.lean": "ebad2bc0cc6db3c4b5eb91bd92a3ab08f068444844b66b42470416ac3352bc9a",
+    "lean/GridBounds.lean": "ac985aad98b8da00395dfa96558b1c1fe9ca94db6ff3a4f66fbd59125aed0d34",
+    "lean/Probe.lean": "d66d0b2ffd9299ed37034e65f86d1ce5f79f03dc9576a494d64e780962b225ea"
+  },
+  "axioms": {
+    "GridBounds.transfer": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GridBounds.positive": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GridBounds.cyclic_upper": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GridBounds.diagonal": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GridBounds.grid_bound": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ],
+    "GridBounds.reflection_cancel": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "axiom_log_sha256": "f123ce757f496dc6ac514bf06801d60810629f8b2d98ca8629794006ac91cb07"
+}

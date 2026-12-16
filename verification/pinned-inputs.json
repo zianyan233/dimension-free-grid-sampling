@@ -1,0 +1,50 @@
+{
+  "repository": "https://github.com/zianyan233/dimension-free-grid-sampling",
+  "commit": "ff967eb7bc4530c6dd96a0526b6f1e2712218b2c",
+  "original_files": {
+    ".gitignore": {
+      "git_blob_sha1": "f1360ff486f812f1142310526a1cb6c4c53a728a",
+      "sha256": "5ac7f3e32f951a609fc76a85178afbca6e85cd4448b19607c1a35efbf7bfc70f"
+    },
+    "CITATION.cff": {
+      "git_blob_sha1": "3c4250f7928ff989d207b296df5017f66d08abfc",
+      "sha256": "ff70443592fbdc9f5237c966b503956f2fade930dc44b4a1aafbc2276927966f"
+    },
+    "REVIEW.md": {
+      "git_blob_sha1": "56709667a0c4116670ecbd6c3c85c5a8a1856819",
+      "sha256": "cd5de622600fda9dca628373189b1748fdde1271e0b66ce2d587f74b4296a6d2"
+    },
+    "paper/main.tex": {
+      "git_blob_sha1": "0b7111e74a960058129b9bf18fa0280f9966ae7f",
+      "sha256": "de55eb08ed96d4e02247e0ea82a31214893f4489bb78fda5f13459823cc3ac8e"
+    },
+    "verification/verify.py": {
+      "git_blob_sha1": "617bb64b0f9565bf4666f927375039ad01f39303",
+      "sha256": "029efc106f357ed25288ffcd241df71d00fbad29ae5089395a7fef7cb9fce536"
+    },
+    "verification/verify.log": {
+      "git_blob_sha1": "f04d328dd0d4df19185284e8bbbf48dc4d07e7c6",
+      "sha256": "ac93a590dbf70ddda7c36e7d7eb349117991a08e70f7c0756da488ba1aff211c"
+    },
+    "lean/lean-toolchain": {
+      "git_blob_sha1": "a8afa7d1b02d96f0671eba854a8dc4b416beb473",
+      "sha256": "3aac669c7a910ec2389f4e4f921b605adf6ebf2d1e0c9b9cd0be4d33f3f5db71"
+    },
+    "lean/lakefile.toml": {
+      "git_blob_sha1": "12a46b931b963838f3b19f4d8a5f27303dc5d7d0",
+      "sha256": "487a162b810b3846486ad26664a06f3ac69753d2caabfecb1655ece7432d444b"
+    },
+    "lean/lake-manifest.json": {
+      "git_blob_sha1": "3a9e04d97fd648805a825e7be7e87545d9c1ef4f",
+      "sha256": "8a8a85f1ba69009bf4faa093f56fb99ad5a30ed671862ef78247fc5360cc3d59"
+    },
+    "LICENSE": {
+      "git_blob_sha1": "e6bd5a77ce7c2d40d90610123b95b32a5affe4c8",
+      "sha256": "6d5425bd58f1879f25d09c3048d56d2828b51755e12a9f95d72be1d636f37491"
+    },
+    "paper/main.pdf": {
+      "git_blob_sha1": "9fa7613cbfa3f3daf644437ec3c7db3b26230224",
+      "sha256": "c85da449ae2cd2a576313e646e5f4026e411e42bf866466ceeb365e0bed626ef"
+    }
+  }
+}

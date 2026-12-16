@@ -1,8 +1,0 @@
-ℹ [2726/2727] Built GridBounds (5.3s)
-info: GridBounds.lean:454:0: 'GridBounds.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: GridBounds.lean:455:0: 'GridBounds.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: GridBounds.lean:456:0: 'GridBounds.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: GridBounds.lean:457:0: 'GridBounds.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: GridBounds.lean:458:0: 'GridBounds.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
-info: GridBounds.lean:459:0: 'GridBounds.reflection_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
-Build completed successfully (2727 jobs).

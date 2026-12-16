@@ -1,0 +1,26 @@
+{
+  "title": "Sharp grid-size dependence in dimension-free polynomial sampling",
+  "authors": [
+    {
+      "name": "Yuanhongde Wang",
+      "orcid": "0009-0002-0915-1481"
+    }
+  ],
+  "date": "2026-12-15",
+  "status": "preprint",
+  "version": "1.0.0",
+  "license": "MIT",
+  "pdf": "paper/main.pdf",
+  "tex": "paper/main.tex",
+  "problemSources": [
+    {
+      "label": "Inventiones mathematicae · Becker, Klein, Slote, Volberg and Zhang, §2 Question 1, printed p. 475 (PDF p. 7)",
+      "url": "https://link.springer.com/content/pdf/10.1007/s00222-024-01306-9.pdf#page=7",
+      "doi": "10.1007/s00222-024-01306-9"
+    }
+  ],
+  "abstract": "For analytic polynomials with individual degree at most K−1, the least dimension-independent exponential sampling base B_K on products of Kth roots of unity satisfies B_K^K ≍ K/log K. For products of arbitrary K-point sets of minimum separation η in the closed disk, the worst-case base has sharp order 1/(η√K). These are asymptotic statements rather than exact finite-K optima.",
+  "verification": "Lean 4.33.1 checks six exact declarations for analytic transfer, cyclic positivity and upper bounds, the diagonal and rotated-grid witness estimates, and the separated-grid reflection identity. Witness degree/rotation, the dimension limit, the Fekete/product argument, and the sharp asymptotic estimates remain paper-level. All six axiom reports use only standard axioms.",
+  "aiDisclosure": "AI tools assisted research, writing, formalization and internal review. This is not external peer review.",
+  "github": "https://github.com/zianyan233/dimension-free-grid-sampling"
+}

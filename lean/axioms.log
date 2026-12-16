@@ -1,0 +1,6 @@
+'GridBounds.transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBounds.positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBounds.cyclic_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBounds.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBounds.grid_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GridBounds.reflection_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]

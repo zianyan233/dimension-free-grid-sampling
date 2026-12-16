@@ -22,5 +22,6 @@
   "abstract": "For analytic polynomials with individual degree at most K−1, the least dimension-independent exponential sampling base B_K on products of Kth roots of unity satisfies B_K^K ≍ K/log K. For products of arbitrary K-point sets of minimum separation η in the closed disk, the worst-case base has sharp order 1/(η√K). These are asymptotic statements rather than exact finite-K optima.",
   "verification": "Lean 4.33.1 checks six exact declarations for analytic transfer, cyclic positivity and upper bounds, the diagonal and rotated-grid witness estimates, and the separated-grid reflection identity. Witness degree/rotation, the dimension limit, the Fekete/product argument, and the sharp asymptotic estimates remain paper-level. All six axiom reports use only standard axioms.",
   "aiDisclosure": "AI tools assisted research, writing, formalization and internal review. This is not external peer review.",
-  "github": "https://github.com/zianyan233/dimension-free-grid-sampling"
+  "github": "https://github.com/zianyan233/dimension-free-grid-sampling",
+  "zenodoDoi": "10.5281/zenodo.25263574"
 }
